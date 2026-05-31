@@ -1,0 +1,6 @@
+﻿[general]
+dtmf => dtmf
+
+[logfiles]
+console => notice,warning,error,debug,dtmf
+dtmf.log => dtmf

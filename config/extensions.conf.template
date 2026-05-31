@@ -1,0 +1,56 @@
+[${SIP_LOGIN}]
+[from-trunk]
+exten => _1XXX,1,NoOp(Appel entrant pour ${EXTEN})
+exten => _1XXX,2,Set(TIMEOUT(absolute)=50)
+same => n,Answer()
+same => n,Stasis(${APP_ARI})
+same => n,Hangup()
+
+exten => _2XXX,1,NoOp(Appel entrant pour ${EXTEN})
+exten => _2XXX,2,Set(TIMEOUT(absolute)=50)
+same => n,Answer()
+same => n,Stasis(${APP_ARI})
+same => n,Hangup()
+
+exten => _3XXX,1,NoOp(Appel entrant pour ${EXTEN})
+exten => _3XXX,2,Set(TIMEOUT(absolute)=50)
+same => n,Answer()
+same => n,Stasis(${APP_ARI})
+same => n,Hangup()
+
+exten => _4XXX,1,NoOp(Appel entrant pour ${EXTEN})
+exten => _4XXX,2,Set(TIMEOUT(absolute)=50)
+same => n,Answer()
+same => n,Stasis(${APP_ARI})
+same => n,Hangup()
+
+exten => _5XXX,1,NoOp(Appel entrant pour ${EXTEN})
+exten => _5XXX,2,Set(TIMEOUT(absolute)=50)
+same => n,Answer()
+same => n,Stasis(${APP_ARI})
+same => n,Hangup()
+
+exten => _6XXX,1,NoOp(Appel entrant pour ${EXTEN})
+exten => _6XXX,2,Set(TIMEOUT(absolute)=50)
+same => n,Answer()
+same => n,Stasis(${APP_ARI})
+same => n,Hangup()
+
+exten => _7XXX,1,NoOp(Appel entrant pour ${EXTEN})
+exten => _7XXX,2,Set(TIMEOUT(absolute)=50)
+same => n,Answer()
+same => n,Stasis(${APP_ARI})
+same => n,Hangup()
+
+exten => _8XXX,1,NoOp(Appel entrant pour ${EXTEN})
+exten => _8XXX,2,Set(TIMEOUT(absolute)=50)
+same => n,Answer()
+same => n,Stasis(${APP_ARI})
+same => n,Hangup()
+
+exten => _9XXX,1,NoOp(Appel entrant pour ${EXTEN})
+exten => _9XXX,2,Set(TIMEOUT(absolute)=50)
+same => n,Answer()
+same => n,Stasis(${APP_ARI})
+same => n,Hangup()
+

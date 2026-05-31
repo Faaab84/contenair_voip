@@ -1,0 +1,24 @@
+[transport-udp]
+type = transport
+protocol = udp
+bind = ${BINDTRUNK}
+
+external_media_address = ${IP_ALERT}
+external_signaling_address = ${IP_ALERT}
+local_net = ${IP_CONTENER}               
+
+[${SIP_LOGIN}]
+type = endpoint
+context = from-trunk
+disallow = all
+allow = ulaw
+aors = ${SIP_LOGIN}
+dtmf_mode = rfc4733
+
+[${SIP_LOGIN}]
+type = aor
+max_contacts=10
+remove_existing = yes
+qualify_frequency = 0
+default_expiration = 300
+maximum_expiration = 600

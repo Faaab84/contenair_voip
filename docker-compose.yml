@@ -1,0 +1,9 @@
+services:
+  DIGIT_SERVER_VOIP:
+    build: .
+    env_file:
+      - secrets.env
+    ports:
+      - "5061:5061/udp"
+      - "8088:8088"
+      - "20000-20100:20000-20100/udp"

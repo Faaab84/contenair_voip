@@ -1,0 +1,5 @@
+﻿[general]
+rtpstart = ${RTPSTART}
+rtpend = ${RTPEND} 
+bindaddr = 0.0.0.0
+icesupport = no
